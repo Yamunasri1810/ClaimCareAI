@@ -1,0 +1,123 @@
+{
+ "id": "CLM-004",
+ "scenario": "Cosmetic procedure (exclusion)",
+ "expected": "RECOMMEND_REJECT",
+ "hospital": "Apollo Care Hospital, Bengaluru",
+ "patient": "Neha Kapoor",
+ "policy_record": {
+  "policy_no": "HLT-0004",
+  "start_date": "2024-01-15",
+  "sum_insured": 500000
+ },
+ "documents": {
+  "pre_auth_form": "PRE-AUTH REQUEST\nPatient: Neha Kapoor\nPolicy: HLT-0004\nHospital: Apollo Care Hospital, Bengaluru\nPlanned procedure: Rhinoplasty (cosmetic)\nEstimated cost: Rs 83500",
+  "id_proof": "AADHAAR (masked)\nName: Neha Kapoor\nAge: 34",
+  "doctor_note": "Dr. Meera Iyer\nPatient Neha Kapoor advised admission for Cosmetic nasal correction. Procedure: Rhinoplasty (cosmetic).",
+  "investigation_reports": "Lab / imaging report\nPatient: Neha Kapoor\nImpression consistent with Cosmetic nasal correction.",
+  "discharge_summary": "DISCHARGE SUMMARY\nPatient: Neha Kapoor\nHospital: Apollo Care Hospital, Bengaluru\nAdmitted: 2026-09-10\nDischarged: 2026-09-11\nDiagnosis: Cosmetic nasal correction\nProcedure: Rhinoplasty (cosmetic)\nCondition at discharge: stable",
+  "itemized_bill": "ITEMIZED BILL\nPatient: Neha Kapoor\nAdmission: 2026-09-10\nRoom Charges - Semi-private x1 @ 3500 = 3500\nSurgeon Fee Rhinoplasty x1 @ 60000 = 60000\nAnaesthesia Charges x1 @ 8000 = 8000\nOT Charges x1 @ 12000 = 12000\nTOTAL: 83500"
+ },
+ "documents_found": [
+  "pre_auth_form",
+  "id_proof",
+  "doctor_note",
+  "investigation_reports",
+  "discharge_summary",
+  "itemized_bill"
+ ],
+ "extracted": {
+  "patient_name": {
+   "value": "Neha Kapoor",
+   "confidence": 0.97
+  },
+  "age": {
+   "value": 34,
+   "confidence": 0.97
+  },
+  "policy_no": {
+   "value": "HLT-0004",
+   "confidence": 0.97
+  },
+  "hospital": {
+   "value": "Apollo Care Hospital, Bengaluru",
+   "confidence": 0.96
+  },
+  "admission_date": {
+   "value": "2026-09-10",
+   "confidence": 0.96
+  },
+  "discharge_date": {
+   "value": "2026-09-11",
+   "confidence": 0.96
+  },
+  "diagnosis": {
+   "value": "Cosmetic nasal correction",
+   "confidence": 0.94
+  },
+  "procedure": {
+   "value": "Rhinoplasty (cosmetic)",
+   "confidence": 0.95
+  },
+  "doctor": {
+   "value": "Dr. Meera Iyer",
+   "confidence": 0.95
+  },
+  "room_type": {
+   "value": "Semi-private",
+   "confidence": 0.96
+  },
+  "room_rate_per_day": {
+   "value": 3500,
+   "confidence": 0.95
+  },
+  "total_amount": {
+   "value": 83500,
+   "confidence": 0.96
+  },
+  "bill_items": {
+   "value": [
+    {
+     "item": "Room Charges - Semi-private",
+     "qty": 1,
+     "unit_price": 3500,
+     "amount": 3500,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Surgeon Fee Rhinoplasty",
+     "qty": 1,
+     "unit_price": 60000,
+     "amount": 60000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Anaesthesia Charges",
+     "qty": 1,
+     "unit_price": 8000,
+     "amount": 8000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "OT Charges",
+     "qty": 1,
+     "unit_price": 12000,
+     "amount": 12000,
+     "date": "2026-09-10"
+    }
+   ],
+   "confidence": 0.95
+  },
+  "bill_patient_name": {
+   "value": "Neha Kapoor",
+   "confidence": 0.95
+  },
+  "bill_admission_date": {
+   "value": "2026-09-10",
+   "confidence": 0.95
+  },
+  "eyes_treated": {
+   "value": 1,
+   "confidence": 0.95
+  }
+ }
+}
