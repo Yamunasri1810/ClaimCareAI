@@ -1,0 +1,130 @@
+{
+ "id": "CLM-011",
+ "scenario": "Cataract sub-limit exceeded",
+ "expected": "HUMAN_REVIEW",
+ "hospital": "Apollo Care Hospital, Bengaluru",
+ "patient": "Lakshmi Iyer",
+ "policy_record": {
+  "policy_no": "HLT-0011",
+  "start_date": "2024-01-15",
+  "sum_insured": 500000
+ },
+ "documents": {
+  "pre_auth_form": "PRE-AUTH REQUEST\nPatient: Lakshmi Iyer\nPolicy: HLT-0011\nHospital: Apollo Care Hospital, Bengaluru\nPlanned procedure: Phacoemulsification cataract surgery\nEstimated cost: Rs 62900",
+  "id_proof": "AADHAAR (masked)\nName: Lakshmi Iyer\nAge: 34",
+  "doctor_note": "Dr. Meera Iyer\nPatient Lakshmi Iyer advised admission for Senile cataract, right eye. Procedure: Phacoemulsification cataract surgery.",
+  "investigation_reports": "Lab / imaging report\nPatient: Lakshmi Iyer\nImpression consistent with Senile cataract, right eye.",
+  "discharge_summary": "DISCHARGE SUMMARY\nPatient: Lakshmi Iyer\nHospital: Apollo Care Hospital, Bengaluru\nAdmitted: 2026-09-10\nDischarged: 2026-09-11\nDiagnosis: Senile cataract, right eye\nProcedure: Phacoemulsification cataract surgery\nCondition at discharge: stable",
+  "itemized_bill": "ITEMIZED BILL\nPatient: Lakshmi Iyer\nAdmission: 2026-09-10\nRoom Charges - Semi-private x1 @ 3500 = 3500\nPhaco Surgery Charges x1 @ 40000 = 40000\nIOL Lens x1 @ 18000 = 18000\nEye Drops x4 @ 250 = 1000\nCBC Test x1 @ 400 = 400\nTOTAL: 62900"
+ },
+ "documents_found": [
+  "pre_auth_form",
+  "id_proof",
+  "doctor_note",
+  "investigation_reports",
+  "discharge_summary",
+  "itemized_bill"
+ ],
+ "extracted": {
+  "patient_name": {
+   "value": "Lakshmi Iyer",
+   "confidence": 0.97
+  },
+  "age": {
+   "value": 34,
+   "confidence": 0.97
+  },
+  "policy_no": {
+   "value": "HLT-0011",
+   "confidence": 0.97
+  },
+  "hospital": {
+   "value": "Apollo Care Hospital, Bengaluru",
+   "confidence": 0.96
+  },
+  "admission_date": {
+   "value": "2026-09-10",
+   "confidence": 0.96
+  },
+  "discharge_date": {
+   "value": "2026-09-11",
+   "confidence": 0.96
+  },
+  "diagnosis": {
+   "value": "Senile cataract, right eye",
+   "confidence": 0.94
+  },
+  "procedure": {
+   "value": "Phacoemulsification cataract surgery",
+   "confidence": 0.95
+  },
+  "doctor": {
+   "value": "Dr. Meera Iyer",
+   "confidence": 0.95
+  },
+  "room_type": {
+   "value": "Semi-private",
+   "confidence": 0.96
+  },
+  "room_rate_per_day": {
+   "value": 3500,
+   "confidence": 0.95
+  },
+  "total_amount": {
+   "value": 62900,
+   "confidence": 0.96
+  },
+  "bill_items": {
+   "value": [
+    {
+     "item": "Room Charges - Semi-private",
+     "qty": 1,
+     "unit_price": 3500,
+     "amount": 3500,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Phaco Surgery Charges",
+     "qty": 1,
+     "unit_price": 40000,
+     "amount": 40000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "IOL Lens",
+     "qty": 1,
+     "unit_price": 18000,
+     "amount": 18000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Eye Drops",
+     "qty": 4,
+     "unit_price": 250,
+     "amount": 1000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "CBC Test",
+     "qty": 1,
+     "unit_price": 400,
+     "amount": 400,
+     "date": "2026-09-10"
+    }
+   ],
+   "confidence": 0.95
+  },
+  "bill_patient_name": {
+   "value": "Lakshmi Iyer",
+   "confidence": 0.95
+  },
+  "bill_admission_date": {
+   "value": "2026-09-10",
+   "confidence": 0.95
+  },
+  "eyes_treated": {
+   "value": 1,
+   "confidence": 0.95
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "id": "CLM-008",
+ "scenario": "Inflated charge",
+ "expected": "HUMAN_REVIEW",
+ "hospital": "Apollo Care Hospital, Bengaluru",
+ "patient": "Vikram Rao",
+ "policy_record": {
+  "policy_no": "HLT-0008",
+  "start_date": "2024-01-15",
+  "sum_insured": 500000
+ },
+ "documents": {
+  "pre_auth_form": "PRE-AUTH REQUEST\nPatient: Vikram Rao\nPolicy: HLT-0008\nHospital: Apollo Care Hospital, Bengaluru\nPlanned procedure: Laparoscopic Appendectomy\nEstimated cost: Rs 55760",
+  "id_proof": "AADHAAR (masked)\nName: Vikram Rao\nAge: 34",
+  "doctor_note": "Dr. Meera Iyer\nPatient Vikram Rao advised admission for Acute appendicitis. Procedure: Laparoscopic Appendectomy.",
+  "investigation_reports": "Lab / imaging report\nPatient: Vikram Rao\nImpression consistent with Acute appendicitis.",
+  "discharge_summary": "DISCHARGE SUMMARY\nPatient: Vikram Rao\nHospital: Apollo Care Hospital, Bengaluru\nAdmitted: 2026-09-10\nDischarged: 2026-09-12\nDiagnosis: Acute appendicitis\nProcedure: Laparoscopic Appendectomy\nCondition at discharge: stable",
+  "itemized_bill": "ITEMIZED BILL\nPatient: Vikram Rao\nAdmission: 2026-09-10\nRoom Charges - Semi-private x2 @ 3500 = 7000\nSurgeon Fee Appendectomy x1 @ 25000 = 25000\nAnaesthesia Charges x1 @ 8000 = 8000\nOT Charges x1 @ 12000 = 12000\nCeftriaxone Injection 1g x4 @ 90 = 360\nParacetamol Injection x3 @ 600 = 1800\nCBC Test x1 @ 400 = 400\nUltrasound Abdomen x1 @ 1200 = 1200\nTOTAL: 55760"
+ },
+ "documents_found": [
+  "pre_auth_form",
+  "id_proof",
+  "doctor_note",
+  "investigation_reports",
+  "discharge_summary",
+  "itemized_bill"
+ ],
+ "extracted": {
+  "patient_name": {
+   "value": "Vikram Rao",
+   "confidence": 0.97
+  },
+  "age": {
+   "value": 34,
+   "confidence": 0.97
+  },
+  "policy_no": {
+   "value": "HLT-0008",
+   "confidence": 0.97
+  },
+  "hospital": {
+   "value": "Apollo Care Hospital, Bengaluru",
+   "confidence": 0.96
+  },
+  "admission_date": {
+   "value": "2026-09-10",
+   "confidence": 0.96
+  },
+  "discharge_date": {
+   "value": "2026-09-12",
+   "confidence": 0.96
+  },
+  "diagnosis": {
+   "value": "Acute appendicitis",
+   "confidence": 0.94
+  },
+  "procedure": {
+   "value": "Laparoscopic Appendectomy",
+   "confidence": 0.95
+  },
+  "doctor": {
+   "value": "Dr. Meera Iyer",
+   "confidence": 0.95
+  },
+  "room_type": {
+   "value": "Semi-private",
+   "confidence": 0.96
+  },
+  "room_rate_per_day": {
+   "value": 3500,
+   "confidence": 0.95
+  },
+  "total_amount": {
+   "value": 55760,
+   "confidence": 0.96
+  },
+  "bill_items": {
+   "value": [
+    {
+     "item": "Room Charges - Semi-private",
+     "qty": 2,
+     "unit_price": 3500,
+     "amount": 7000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Surgeon Fee Appendectomy",
+     "qty": 1,
+     "unit_price": 25000,
+     "amount": 25000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Anaesthesia Charges",
+     "qty": 1,
+     "unit_price": 8000,
+     "amount": 8000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "OT Charges",
+     "qty": 1,
+     "unit_price": 12000,
+     "amount": 12000,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Ceftriaxone Injection 1g",
+     "qty": 4,
+     "unit_price": 90,
+     "amount": 360,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Paracetamol Injection",
+     "qty": 3,
+     "unit_price": 600,
+     "amount": 1800,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "CBC Test",
+     "qty": 1,
+     "unit_price": 400,
+     "amount": 400,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Ultrasound Abdomen",
+     "qty": 1,
+     "unit_price": 1200,
+     "amount": 1200,
+     "date": "2026-09-10"
+    }
+   ],
+   "confidence": 0.95
+  },
+  "bill_patient_name": {
+   "value": "Vikram Rao",
+   "confidence": 0.95
+  },
+  "bill_admission_date": {
+   "value": "2026-09-10",
+   "confidence": 0.95
+  },
+  "eyes_treated": {
+   "value": 1,
+   "confidence": 0.95
+  }
+ }
+}
