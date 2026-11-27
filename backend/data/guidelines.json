@@ -1,0 +1,10 @@
+{
+  "source": "Illustrative length-of-stay guideline table (synthetic; replace with your insurer's / standard treatment guideline table)",
+  "procedures": [
+    {"id": "G-01", "key": "appendectomy", "name": "Appendectomy", "aliases": ["appendectomy", "appendicectomy"], "expected_los": 2, "max_los": 4},
+    {"id": "G-02", "key": "normal delivery", "name": "Normal delivery", "aliases": ["normal delivery", "vaginal delivery"], "expected_los": 2, "max_los": 3},
+    {"id": "G-03", "key": "cataract", "name": "Cataract surgery", "aliases": ["cataract", "phaco"], "expected_los": 1, "max_los": 1},
+    {"id": "G-04", "key": "knee replacement", "name": "Knee replacement", "aliases": ["knee replacement", "tkr"], "expected_los": 4, "max_los": 7},
+    {"id": "G-05", "key": "dengue", "name": "Dengue (non-severe)", "aliases": ["dengue"], "expected_los": 3, "max_los": 5}
+  ]
+}

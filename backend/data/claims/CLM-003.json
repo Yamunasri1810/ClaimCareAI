@@ -1,0 +1,123 @@
+{
+ "id": "CLM-003",
+ "scenario": "Admission inside 30-day waiting period",
+ "expected": "RECOMMEND_REJECT",
+ "hospital": "Apollo Care Hospital, Bengaluru",
+ "patient": "Karan Mehta",
+ "policy_record": {
+  "policy_no": "HLT-0003",
+  "start_date": "2026-08-25",
+  "sum_insured": 500000
+ },
+ "documents": {
+  "pre_auth_form": "PRE-AUTH REQUEST\nPatient: Karan Mehta\nPolicy: HLT-0003\nHospital: Apollo Care Hospital, Bengaluru\nPlanned procedure: Conservative management\nEstimated cost: Rs 15150",
+  "id_proof": "AADHAAR (masked)\nName: Karan Mehta\nAge: 34",
+  "doctor_note": "Dr. Meera Iyer\nPatient Karan Mehta advised admission for Dengue fever (non-severe). Procedure: Conservative management.",
+  "investigation_reports": "Lab / imaging report\nPatient: Karan Mehta\nImpression consistent with Dengue fever (non-severe).",
+  "discharge_summary": "DISCHARGE SUMMARY\nPatient: Karan Mehta\nHospital: Apollo Care Hospital, Bengaluru\nAdmitted: 2026-09-10\nDischarged: 2026-09-13\nDiagnosis: Dengue fever (non-severe)\nProcedure: Conservative management\nCondition at discharge: stable",
+  "itemized_bill": "ITEMIZED BILL\nPatient: Karan Mehta\nAdmission: 2026-09-10\nRoom Charges - Semi-private x3 @ 3500 = 10500\nIV Fluids x6 @ 200 = 1200\nPlatelet Count Test x3 @ 350 = 1050\nDoctor Visit Charges x3 @ 800 = 2400\nTOTAL: 15150"
+ },
+ "documents_found": [
+  "pre_auth_form",
+  "id_proof",
+  "doctor_note",
+  "investigation_reports",
+  "discharge_summary",
+  "itemized_bill"
+ ],
+ "extracted": {
+  "patient_name": {
+   "value": "Karan Mehta",
+   "confidence": 0.97
+  },
+  "age": {
+   "value": 34,
+   "confidence": 0.97
+  },
+  "policy_no": {
+   "value": "HLT-0003",
+   "confidence": 0.97
+  },
+  "hospital": {
+   "value": "Apollo Care Hospital, Bengaluru",
+   "confidence": 0.96
+  },
+  "admission_date": {
+   "value": "2026-09-10",
+   "confidence": 0.96
+  },
+  "discharge_date": {
+   "value": "2026-09-13",
+   "confidence": 0.96
+  },
+  "diagnosis": {
+   "value": "Dengue fever (non-severe)",
+   "confidence": 0.94
+  },
+  "procedure": {
+   "value": "Conservative management",
+   "confidence": 0.95
+  },
+  "doctor": {
+   "value": "Dr. Meera Iyer",
+   "confidence": 0.95
+  },
+  "room_type": {
+   "value": "Semi-private",
+   "confidence": 0.96
+  },
+  "room_rate_per_day": {
+   "value": 3500,
+   "confidence": 0.95
+  },
+  "total_amount": {
+   "value": 15150,
+   "confidence": 0.96
+  },
+  "bill_items": {
+   "value": [
+    {
+     "item": "Room Charges - Semi-private",
+     "qty": 3,
+     "unit_price": 3500,
+     "amount": 10500,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "IV Fluids",
+     "qty": 6,
+     "unit_price": 200,
+     "amount": 1200,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Platelet Count Test",
+     "qty": 3,
+     "unit_price": 350,
+     "amount": 1050,
+     "date": "2026-09-10"
+    },
+    {
+     "item": "Doctor Visit Charges",
+     "qty": 3,
+     "unit_price": 800,
+     "amount": 2400,
+     "date": "2026-09-10"
+    }
+   ],
+   "confidence": 0.95
+  },
+  "bill_patient_name": {
+   "value": "Karan Mehta",
+   "confidence": 0.95
+  },
+  "bill_admission_date": {
+   "value": "2026-09-10",
+   "confidence": 0.95
+  },
+  "eyes_treated": {
+   "value": 1,
+   "confidence": 0.95
+  }
+ }
+}

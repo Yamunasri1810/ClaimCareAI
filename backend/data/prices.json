@@ -1,0 +1,22 @@
+{
+  "tolerance": 1.5,
+  "items": {
+    "ceftriaxone injection": [60, 150],
+    "paracetamol injection": [20, 60],
+    "cbc test": [250, 600],
+    "ultrasound abdomen": [700, 1800],
+    "surgeon fee appendectomy": [15000, 40000],
+    "anaesthesia charges": [4000, 12000],
+    "ot charges": [8000, 20000],
+    "phaco surgery charges": [15000, 40000],
+    "iol lens": [3000, 18000],
+    "eye drops": [100, 400],
+    "iv fluids": [100, 400],
+    "platelet count test": [200, 500],
+    "doctor visit charges": [500, 1500]
+  },
+  "unrelated": {
+    "cataract": ["angiography", "dialysis", "cardiac", "stent", "chemotherapy"],
+    "appendectomy": ["cardiac", "stent", "dialysis", "chemotherapy"]
+  }
+}

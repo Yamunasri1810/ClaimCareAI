@@ -1,0 +1,34 @@
+{
+  "policy_name": "Sample Health Shield Policy (synthetic wording for demo)",
+  "network_hospitals": ["Apollo Care Hospital", "Fortis City Hospital", "Manipal Central Hospital", "Narayana Health Plus", "Max Wellness Hospital"],
+  "required_documents": ["pre_auth_form", "id_proof", "doctor_note", "investigation_reports", "discharge_summary", "itemized_bill"],
+  "document_labels": {
+    "pre_auth_form": "Pre-authorization form",
+    "id_proof": "ID proof",
+    "doctor_note": "Doctor's note",
+    "investigation_reports": "Investigation reports",
+    "discharge_summary": "Discharge summary",
+    "itemized_bill": "Itemized bill"
+  },
+  "initial_waiting_days": 30,
+  "specific_waiting_months": {"cataract": 24, "hernia": 24, "knee replacement": 24},
+  "exclusions": [
+    {"keywords": ["cosmetic", "rhinoplasty", "liposuction", "botox"], "clause": "4.1", "label": "cosmetic surgery"},
+    {"keywords": ["dental"], "clause": "4.1", "label": "dental treatment"},
+    {"keywords": ["infertility", "ivf"], "clause": "4.1", "label": "infertility treatment"}
+  ],
+  "room_rent_pct": 0.01,
+  "sublimits": {"cataract": {"amount": 40000, "per_eye": true, "clause": "5.2"}},
+  "clauses": {
+    "3.1": "Initial waiting period: 30 days from policy start date for all illnesses, except accidents.",
+    "3.2": "Specific waiting period: 24 months from policy start for cataract, hernia and knee replacement.",
+    "4.1": "Exclusions: cosmetic or aesthetic surgery, dental treatment (unless due to accident), infertility treatment.",
+    "5.1": "Room rent limit: 1% of the sum insured per day.",
+    "5.2": "Cataract sub-limit: Rs 40,000 per eye.",
+    "6.1": "Cashless facility is available only at network hospitals.",
+    "7.1": "Required documents for cashless claims: pre-authorization form, ID proof, doctor's note, investigation reports, discharge summary, itemized bill.",
+    "8.1": "If room rent exceeds the limit in Clause 5.1, all other admissible charges are reduced in the same proportion.",
+    "9.1": "The insurer may query or reject claims with inconsistent documents or with charges above reasonable and customary rates.",
+    "10.1": "No claim is finally declined without confirmation by a claims reviewer."
+  }
+}
